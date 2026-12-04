@@ -1,0 +1,10 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Operating system files
+.DS_Store
+Thumbs.db
+# Editor settings
+.vscode/
